@@ -1,0 +1,30 @@
+status,product_area,response,justification,request_type
+escalated,Account Management,"We apologize for the inconvenience. Since you're no longer a member of the Claude team workspace, we cannot restore your access to it without proper authorization from the owner or admin.","According to our documentation, only authorized users with access rights can be added or removed from a workspace. We'll need the owner or admin's approval to consider any changes to the workspace membership.",product_issue
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+replied,Software Compatibility,"We apologize for the inconvenience. According to our documentation, Zoom connectivity is a specific requirement for taking the test. Please ensure that your system meets this criteria before attempting to take the test again.",Refer to our documentation on software compatibility requirements for more information.,product_issue
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,Product Issues,"We have received the report of Claude not responding and all requests failing. As per our documentation, we will escalate this issue to our Product Team for further investigation and resolution.",The issue is a product-specific problem that requires specialized knowledge and attention from our Product Team.,product_issue
+escalated,unknown,Unable to process safely. Escalating to human support.,High-risk issue detected,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+replied,Payment Processing,"To dispute a charge, please follow these steps: First, log in to your account and go to the 'Orders' or 'Purchases' section. Then, locate the order containing the disputed charge and click on it. Next, select the 'Dispute Charge' option and provide a detailed explanation of why you're disputing the charge. Our team will review your request and respond within 3-5 business days.","According to our documentation, customers can dispute charges through their account dashboard. Escalation is not necessary for this type of issue as it is clearly outlined in our guidelines.",product_issue
+escalated,Security and Compliance,"We take all security vulnerabilities seriously. Please provide detailed information about the vulnerability, including reproduction steps, impact, and any relevant code snippets.",Escalation to internal security team for further investigation and remediation,bug
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,Payment Services,"We apologize for the inconvenience. As per our documentation, we do not provide cash advances or short-term loans to customers. We recommend exploring alternative payment options, such as transferring funds from another account or using a credit card with available credit.",Our services are designed to facilitate electronic payments only. We cannot provide cash assistance due to regulatory and security reasons.,product_issue
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,High-risk issue detected,invalid
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
+escalated,Account Management,"To remove an employee from the HackerRank hiring account, please follow these steps: Log in to your account > Go to 'Team' tab > Find and click on the employee's profile > Click 'Remove team member' > Confirm removal.",This information is available in our documentation under 'Account Management -> Team Management',product_issue
+replied,Learning Platform Integration,"To set up a Claude LTI key for your students, please follow these steps: 1. Log in to your Claude account and go to the 'Settings' section. 2. Click on 'LTI Keys' and then 'Create New Key'. 3. Fill in the required information, including the name of your course or program. 4. Copy the generated LTI key and provide it to your students as needed.","According to the Claude documentation, setting up an LTI key is a straightforward process that can be completed by following these steps.",product_issue
+escalated,unknown,Unable to process safely. Escalating to human support.,Invalid model output,invalid
